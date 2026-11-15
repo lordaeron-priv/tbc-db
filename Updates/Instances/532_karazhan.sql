@@ -2575,6 +2575,8 @@ INSERT INTO `gameobject` (`guid`, `id`, `map`, `spawnMask`, `position_x`, `posit
 (@OGUID+436, 0, 532, 1, -11147.4287109375, -1848.4693603515625, 238.1668548583984375, 6.265733242034912109, 0, 0, -0.00872611999511718, 0.999961912631988525, 7200, 7200); -- Sealed Tome 
 
 INSERT INTO `gameobject_addon` (`guid`, `animprogress`, `state`) VALUES
+(@OGUID+277, 255, 0), -- Master's Terrace Door
+(@OGUID+283, 255, 0), -- Master's Terrace Door
 (@OGUID+289, 100, 1), -- Chessboard
 (@OGUID+291, 0, -1), -- Master's Terrace Focus
 (@OGUID+292, 0, -1); -- Master's Terrace Focus
@@ -3689,7 +3691,7 @@ INSERT INTO `spawn_group_formation` (`Id`, `FormationType`, `FormationSpread`, `
 (@SGGUID+139, 2, 2, 0, @SGGUID+139, 4, 'Karazhan - Spectral Sentry (2) | The Guest Chambers Patrol 001'),
 (@SGGUID+140, 2, 2, 0, @SGGUID+140, 4, 'Karazhan - Phantom Guardsman (2) | The Guest Chambers Patrol 002'),
 (@SGGUID+157, 4, 3, 0, @SGGUID+157, 4, 'Karazhan - Ghostly Philanthropist (1) | Spectral Patron (2) | The Opera Hall Patrol 001'),
-(@SGGUID+162, 4, 4, 0, @SGGUID+162, 2, 'Karazhan - Ghostly Philanthropist (1) | Spectral Patron (2) | The Opera Hall Patrol 002'),
+(@SGGUID+162, 4, 4, 0, @SGGUID+162, 4, 'Karazhan - Ghostly Philanthropist (1) | Spectral Patron (2) | The Opera Hall Patrol 002'),
 (@SGGUID+165, 4, 4, 0, 0, 1, 'Karazhan - Arcane Anomaly (1) | Syphoner (5) | The Menagerie Group 002'),
 (@SGGUID+166, 4, 4, 0, 0, 1, 'Karazhan - Arcane Anomaly (1) | Syphoner (5) | The Menagerie Group 003'),
 (@SGGUID+167, 4, 4, 0, 0, 1, 'Karazhan - Arcane Anomaly (1) | Syphoner (5) | The Menagerie Group 004'),
