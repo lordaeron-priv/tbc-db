@@ -860,6 +860,7 @@ REPLACE INTO `creature_template_addon` (`entry`, `mount`, `stand_state`, `sheath
 (10117, 0, 7, 1, 0, 0, NULL), -- Tortured Slave
 (12944, 0, 0, 1, 0, 0, NULL), -- Lokhtos Darkbargainer
 (15549, 0, 0, 1, 0, 0, '25824'), -- Elder Morndeep
+(16050, 0, 0, 1, 0, 0, '8601'), -- Rotfang
 (16051, 0, 0, 1, 0, 0, '12360'), -- Snokh Blackspine
 (16079, 0, 0, 1, 0, 0, NULL); -- Theldren Trigger
 
@@ -3032,6 +3033,7 @@ INSERT INTO `dbscripts_on_go_template_use` (`id`, `delay`, `command`, `datalong`
 (161459, 0, 10, 9441, 10800000, 0, 0, 0, 0, 0, 0, 0, 0, 549.701, -214.474, -36.8893, 0.331613, 'Spawn Dark Keeper Zimrel and his guards'),
 (161459, 0, 10, 9445, 10800000, 0, 0, 0, 0, 0, 0, 0, 0, 549.796, -217.958, -36.8654, 0.890118, 'Spawn Dark Keeper Zimrel and his guards'),
 (161459, 0, 10, 9445, 10800000, 0, 0, 0, 0, 0, 0, 0, 0, 548.083, -212.932, -36.8628, 6.26573, 'Spawn Dark Keeper Zimrel and his guards'),
+(161460, 0, 27, 4, 0, 0, 0, 0, 0x02, 0, 0, 0, 0, 0, 0, 0, 0, 'The Shadowforge Lock - set no-interact'),
 (164818, 0, 10, 9442, 10800000, 0, 0, 0, 0, 0, 0, 0, 0, 679.491, -7.79026, -59.9754, 1.8326, 'Spawn Dark Keeper Ofgut and his guards'),
 (164818, 0, 10, 9445, 10800000, 0, 0, 0, 0, 0, 0, 0, 0, 680.491, -6.79026, -59.9754, 2.18166, 'Spawn Dark Keeper Ofgut and his guards'),
 (164818, 0, 10, 9445, 10800000, 0, 0, 0, 0, 0, 0, 0, 0, 681.491, -5.79026, -59.9754, 2.58309, 'Spawn Dark Keeper Ofgut and his guards'),
